@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="mis citas, historial, citas pasadas, citas futuras, cancelar cita">
+  <title>eSalud - Mis Citas</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; Mis Citas
+  </div>
+
+  <main>
+    <h1>Mis citas</h1>
+    <p>Aquí puedes ver tus citas agendadas y cancelarlas si lo necesitas.</p>
+
+    <!-- Aquí se muestran las citas del paciente -->
+    <div id="contenedorHistorial"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <script src="../js/datos.js"></script>
+  <!-- auth.js primero porque historial.js usa verificarSesion -->
+  <script src="../js/auth.js"></script>
+  <script src="../js/historial.js"></script>
+</body>
+</html>

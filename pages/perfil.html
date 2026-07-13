@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eSalud - Mi Perfil</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; Mi Perfil
+  </div>
+
+  <main>
+    <h1>Mi perfil</h1>
+
+    <label>Nombre:</label>
+    <input type="text" id="perfilNombre" placeholder="Tu nombre">
+
+    <label>Correo:</label>
+    <input type="email" id="perfilCorreo" placeholder="Tu correo">
+
+    <label>Tipo de cuenta:</label>
+    <input type="text" id="perfilRol" disabled>
+
+    <p id="mensajePerfil" style="display:none;"></p>
+
+    <button onclick="guardarPerfil()">Guardar cambios</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <script src="../js/datos.js"></script>
+  <!-- auth.js primero porque perfil.js usa verificarSesion y mostrarMensaje -->
+  <script src="../js/auth.js"></script>
+  <script src="../js/perfil.js"></script>
+</body>
+</html>

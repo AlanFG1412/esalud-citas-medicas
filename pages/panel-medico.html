@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eSalud - Mi Agenda</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; Mi Agenda
+  </div>
+
+  <main>
+    <h1>Agenda del médico</h1>
+    <p id="bienvenidaMedico"></p>
+
+    <!-- Aquí se muestran las citas asignadas al médico -->
+    <div id="contenedorAgenda"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <!-- datos.js contiene la lista de médicos -->
+  <script src="../js/datos.js"></script>
+  <!-- auth.js primero porque medico.js usa verificarMedico -->
+  <script src="../js/auth.js"></script>
+  <script src="../js/medico.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="citas medicas, salud, medicos, clinica, eSalud, agendar">
+  <title>eSalud - Inicio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="pages/medicos.html">Médicos</a></li>
+        <li><a href="pages/historial.html">Mis Citas</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">Inicio</div>
+
+  <main>
+    <h1>Bienvenido a eSalud</h1>
+    <p>
+      Plataforma web para agendar citas médicas en clínicas privadas. Consulta la
+      disponibilidad de los médicos por especialidad, agenda tu cita en línea y recibe
+      la confirmación por correo.
+    </p>
+
+    <!-- Barra de búsqueda del sitio -->
+    <input type="text" id="searchBar" placeholder="Buscar en el sitio...">
+    <div id="searchResults"></div>
+
+    <!-- Especialidades que atiende la clínica -->
+    <h2>Especialidades disponibles</h2>
+    <div class="lista-especialidades">
+      <div class="especialidad-item">Cardiología</div>
+      <div class="especialidad-item">Pediatría</div>
+      <div class="especialidad-item">Dermatología</div>
+      <div class="especialidad-item">Ginecología</div>
+      <div class="especialidad-item">Medicina General</div>
+      <div class="especialidad-item">Oftalmología</div>
+    </div>
+
+    <!-- Pasos de cómo funciona -->
+    <section>
+      <h2>¿Cómo funciona?</h2>
+      <ul>
+        <li>Crea tu cuenta o inicia sesión como paciente.</li>
+        <li>Busca un médico por especialidad o por nombre.</li>
+        <li>Elige una fecha y un horario disponible.</li>
+        <li>Selecciona si la consulta es presencial o teleconsulta.</li>
+        <li>Recibe la confirmación y revisa tus citas en "Mis Citas".</li>
+      </ul>
+      <a href="pages/medicos.html"><button>Buscar un médico</button></a>
+    </section>
+
+    <!-- Cuentas de prueba para revisar el sistema -->
+    <section>
+      <h2>Cuentas de prueba</h2>
+      <p>Puedes iniciar sesión con cualquiera de estas cuentas (contraseña: <strong>1234</strong>):</p>
+      <table>
+        <tr>
+          <th>Rol</th>
+          <th>Correo</th>
+          <th>Contraseña</th>
+        </tr>
+        <tr>
+          <td>Paciente</td>
+          <td>paciente@esalud.com</td>
+          <td>1234</td>
+        </tr>
+        <tr>
+          <td>Médico</td>
+          <td>medico@esalud.com</td>
+          <td>1234</td>
+        </tr>
+        <tr>
+          <td>Administrador</td>
+          <td>admin@esalud.com</td>
+          <td>1234</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <!-- datos.js primero porque crea los usuarios y datos de ejemplo -->
+  <script src="js/datos.js"></script>
+
+  <!-- Barra de búsqueda del sitio -->
+  <script src="js/search.js"></script>
+
+  <!-- auth.js maneja el menú según la sesión -->
+  <script src="js/auth.js"></script>
+</body>
+</html>

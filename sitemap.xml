@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>index.html</loc>
+  </url>
+  <url>
+    <loc>pages/medicos.html</loc>
+  </url>
+  <url>
+    <loc>pages/agendar.html</loc>
+  </url>
+  <url>
+    <loc>pages/historial.html</loc>
+  </url>
+  <url>
+    <loc>pages/login.html</loc>
+  </url>
+  <url>
+    <loc>pages/perfil.html</loc>
+  </url>
+  <url>
+    <loc>pages/panel-medico.html</loc>
+  </url>
+  <url>
+    <loc>pages/admin.html</loc>
+  </url>
+  <url>
+    <loc>pages/contacto.html</loc>
+  </url>
+</urlset>

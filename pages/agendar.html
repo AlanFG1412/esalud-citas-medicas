@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="agendar cita, horarios, disponibilidad, teleconsulta, presencial">
+  <title>eSalud - Agendar Cita</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; <a href="medicos.html">Médicos</a> &gt; Agendar Cita
+  </div>
+
+  <main>
+    <h1>Agendar cita</h1>
+
+    <!-- Datos del médico seleccionado -->
+    <section id="infoMedico"></section>
+
+    <!-- Formulario para elegir fecha, horario y tipo de consulta -->
+    <section>
+      <h2>Elige la fecha y el horario</h2>
+
+      <label>Fecha de la cita:</label>
+      <input type="date" id="fechaCita" onchange="generarHorarios()">
+
+      <label>Horarios disponibles:</label>
+      <div id="contenedorHorarios">
+        <p>Primero elige una fecha.</p>
+      </div>
+
+      <label>Tipo de consulta:</label>
+      <select id="tipoConsulta">
+        <option value="Presencial">Presencial</option>
+        <option value="Teleconsulta">Teleconsulta</option>
+      </select>
+
+      <p id="mensajeCita" style="display:none;"></p>
+
+      <button onclick="agendarCita()">Confirmar cita</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <!-- datos.js contiene los horarios de atención -->
+  <script src="../js/datos.js"></script>
+  <!-- auth.js primero porque citas.js usa verificarSesion y mostrarMensaje -->
+  <script src="../js/auth.js"></script>
+  <script src="../js/citas.js"></script>
+</body>
+</html>

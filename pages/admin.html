@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eSalud - Panel Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; Panel Admin
+  </div>
+
+  <main>
+    <h1>Panel de administración</h1>
+    <p id="bienvenidaAdmin"></p>
+
+    <!-- ── CONSULTORIOS ── -->
+    <section>
+      <h2>Consultorios y médicos</h2>
+      <div id="contenedorConsultorios"></div>
+    </section>
+
+    <!-- ── CITAS / OCUPACIÓN ── -->
+    <section>
+      <h2>Ocupación de citas</h2>
+      <div id="contenedorCitas"></div>
+    </section>
+
+    <!-- ── REPORTES ── -->
+    <section>
+      <h2>Reporte de atención</h2>
+      <p>Genera un reporte con el número de citas por especialidad.</p>
+      <button onclick="generarReporte()">Generar reporte</button>
+      <div id="contenedorReporte"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <!-- datos.js contiene la lista de médicos y consultorios -->
+  <script src="../js/datos.js"></script>
+  <!-- auth.js primero porque admin.js usa verificarAdmin -->
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

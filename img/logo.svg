@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="50" viewBox="0 0 160 50">
+  <!-- Cuadro con la cruz médica -->
+  <rect x="0" y="0" width="50" height="50" rx="10" fill="#0a9396"/>
+  <!-- Cruz blanca -->
+  <rect x="21" y="10" width="8" height="30" rx="2" fill="#ffffff"/>
+  <rect x="10" y="21" width="30" height="8" rx="2" fill="#ffffff"/>
+  <!-- Nombre del sitio -->
+  <text x="60" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#0a9396">eSalud</text>
+  <text x="60" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#5a7a7a">Citas Médicas</text>
+</svg>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="medicos, especialidad, buscar medico, cardiologia, pediatria, agendar">
+  <title>eSalud - Médicos</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.svg" alt="Logo eSalud" class="logo">
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="medicos.html">Médicos</a></li>
+        <li><a href="historial.html">Mis Citas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Inicio</a> &gt; Médicos
+  </div>
+
+  <main>
+    <h1>Buscar médico</h1>
+    <p>Busca por nombre o filtra por especialidad y agenda tu cita.</p>
+
+    <!-- Buscador por nombre o especialidad -->
+    <label>Buscar por nombre o especialidad:</label>
+    <input type="text" id="buscadorMedicos" placeholder="Ej. cardiología o López" onkeyup="filtrarMedicos()">
+
+    <!-- Filtro por especialidad -->
+    <label>Filtrar por especialidad:</label>
+    <select id="filtroEspecialidad" onchange="filtrarMedicos()">
+      <option value="">Todas las especialidades</option>
+    </select>
+
+    <!-- Aquí se muestran las tarjetas de médicos -->
+    <div id="contenedorMedicos"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Universidad Tecnológica de Puebla</p>
+  </footer>
+
+  <!-- datos.js primero porque contiene la lista de médicos -->
+  <script src="../js/datos.js"></script>
+  <script src="../js/medicos.js"></script>
+  <script src="../js/auth.js"></script>
+</body>
+</html>

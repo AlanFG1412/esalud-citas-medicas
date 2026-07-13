@@ -1,0 +1,26 @@
+# ─── Sistema operativo ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Editores ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ─── Dependencias y compilados ───────────────────────
+node_modules/
+dist/
+build/
+
+# ─── Registros y temporales ──────────────────────────
+*.log
+npm-debug.log*
+.cache/
+tmp/
+
+# ─── Archivos con datos sensibles ────────────────────
+.env
+.env.local
+*.key
